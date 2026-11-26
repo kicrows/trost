@@ -1,0 +1,22 @@
+# Exhibition Info - Format: one item per line
+# Leave empty if not needed
+# Lines starting with # are comments
+# Links: Use any label name you want (format: link: Name|URL)
+# You can have 1-3 links (or more), each with its own custom label
+
+headline:Vessels: Engine Room
+date:01 10 — 15 10 2026
+
+artist: Jakob Kolb
+
+Part of steirischer herbst Festival Graz
+
+curation: Markus Sworcik, René Stiegler
+photography: Tom Biela|https://tombiela.com, Martin Guevara Kunerth
+
+text:
+Vessels: Engine Room makes memory tangible as a spatial, medial and material process. Jakob Kolb’s installation connects live performance, storage and acoustic decay. During the Source Performances, Kolb and Lluís Martínez generate an acoustic snapshot with the audience. The material enters a sculptural feedback system, transforming as details disappear and narratives erode. Presented at Kunstraum TROST in cooperation with steirischer herbst ’26.
+
+What if matter could remember? What if every surface, object and fragment carried traces of what had happened to it – frequencies, gestures, residues of time? Found materials, steel, glass, light and sound form a fragile apparatus in which memory becomes volatile: accumulating, mutating, leaking into other forms. The installation moves between technological fantasy and material residue, dystopian machinery and playful assembly. Objects become vessels, sound becomes a trace, and the room resembles a fragment of a future already beginning to decay.
+
+link: Jakob Kolb|https://jakobkolb.com/works/vessels-engine-room-trost
