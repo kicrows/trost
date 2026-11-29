@@ -1,0 +1,20 @@
+# Exhibition Info - Format: one item per line
+# Leave empty if not needed
+# Lines starting with # are comments
+# Links: Use any label name you want (format: link: Name|URL)
+# You can have 1-3 links (or more), each with its own custom label
+
+headline:
+date:
+
+artists:
+Artists:
+
+curation:
+
+text:
+
+
+link:
+
+photography: Tom Biela|https://tombiela.com

@@ -1,0 +1,6 @@
+# Images list - Format: filename|caption
+# One image per line
+# Leave caption empty if no caption needed
+# Example: 01_image.jpg|This is the caption 
+
+

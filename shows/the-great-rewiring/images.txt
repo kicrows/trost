@@ -1,0 +1,23 @@
+# Images list - Format: filename|caption
+# One image per line
+# Leave caption empty if no caption needed
+# Example: 01_image.jpg|This is the caption
+
+01-261112-Trost-Great-Rewiring-079-Tom Biela.jpg|Installation View
+02-261112-Trost-Great-Rewiring-002-Tom Biela.jpg|Installation View
+03-261112-Trost-Great-Rewiring-066-Tom Biela.jpg|Nanna Kaiser, Ich komme später nach [I'll be there later], 2026, Größe variabel, Ölfarbe und Kugelschreiber auf Kleidung
+04-261112-Trost-Great-Rewiring-076-Tom Biela.jpg|
+05-261112-Trost-Great-Rewiring-121-Tom Biela.jpg|
+06-261112-Trost-Great-Rewiring-139-Tom Biela.jpg|Nanna Kaiser, Die Schneemalerin [The snow painter], 2026, Audio/audio
+07-261112-Trost-Great-Rewiring-165-Tom Biela.jpg|Nanna Kaiser, Ich komme später nach [I'll be there later], 2026, Größe variabel, Ölfarbe und Kugelschreiber auf Kleidung
+08-261112-Trost-Great-Rewiring-224-Tom Biela.jpg|Hanna Besenhard, Metropolitan textures: dance empire, Holz, Schafwollfilz natur, Schafwollfilz gefärbt mit Haarfarbe (092 Pillar Box Red, 1-1 Blue Black)
+09-261112-Trost-Great-Rewiring-179-Tom Biela.jpg|Hanna Besenhard, Metropolitan textures: baby gang Holz, Schafwollfilz natur, Schafwollfilz gefärbt mit Haarfarbe (092 Pillar Box Red, 1-1 Blue Black)
+10-261112-Trost-Great-Rewiring-192-Tom Biela.jpg|Hanna Besenhard, Metropolitan textures: baby gang Holz, Schafwollfilz natur, Schafwollfilz gefärbt mit Haarfarbe (092 Pillar Box Red, 1-1 Blue Black)
+11-261112-Trost-Great-Rewiring-172-Tom Biela.jpg|Hanna Besenhard, Metropolitan textures: dance empire, Holz, Schafwollfilz natur, Schafwollfilz gefärbt mit Haarfarbe (092 Pillar Box Red, 1-1 Blue Black)
+12-261112-Trost-Great-Rewiring-231-Tom Biela.jpg|Hanna Besenhard, Metropolitan textures: dance empire, Holz, Schafwollfilz natur, Schafwollfilz gefärbt mit Haarfarbe (092 Pillar Box Red, 1-1 Blue Black)
+13-261112-Trost-Great-Rewiring-212-Tom Biela.jpg|Hanna Besenhard, Metropolitan textures: dance empire, Holz, Schafwollfilz natur, Schafwollfilz gefärbt mit Haarfarbe (092 Pillar Box Red, 1-1 Blue Black)
+14-261112-Trost-Great-Rewiring-154-Tom Biela.jpg|Nanna Kaiser, Ich komme später nach [I'll be there later], 2026, Größe variabel, Ölfarbe und Kugelschreiber auf Kleidung
+15-261112-Trost-Great-Rewiring-269-Tom Biela.jpg|Nanna Kaiser, Ich komme später nach [I'll be there later], 2026, Größe variabel, Ölfarbe und Kugelschreiber auf Kleidung
+16-261112-Trost-Great-Rewiring-277-Tom Biela.jpg|
+17-261112-Trost-Great-Rewiring-193-Tom Biela.jpg|Hanna Besenhard, Metropolitan textures: dance empire, Holz, Schafwollfilz natur, Schafwollfilz gefärbt mit Haarfarbe (092 Pillar Box Red, 1-1 Blue Black)
+18-261112-Trost-Great-Rewiring-091-Tom Biela.jpg|

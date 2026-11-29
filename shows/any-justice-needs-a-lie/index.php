@@ -10,7 +10,6 @@ header('Pragma: no-cache');
 header('Expires: 0');
 
 // Configuration
-$exhibitionName = 'Any Justice Needs a Lie';
 $exhibitionSlug = 'any-justice-needs-a-lie';
 
 // Paths - files are in the same directory as this index.php
@@ -205,8 +204,8 @@ if (isset($_GET['debug'])) {
     exit; // Stop here to see debug info
 }
 
-// Use info headline or fallback to config
-$pageTitle = !empty($info['headline']) ? $info['headline'] : $exhibitionName;
+// The exhibition title is maintained in info.txt
+$pageTitle = $info['headline'];
 $descriptionLength = function_exists('mb_strlen') ? mb_strlen($info['text']) : strlen($info['text']);
 $isLongDescription = $descriptionLength > 1300;
 $isVeryLongDescription = $descriptionLength > 3000;

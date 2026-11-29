@@ -1,0 +1,79 @@
+# Exhibition Info - Format: one item per line
+# Leave empty if not needed
+# Lines starting with # are comments
+# Links: Use any label name you want (format: link: Name|URL)
+# You can have 1-3 links (or more), each with its own custom label
+
+headline: The Great Rewiring
+date: 30 10 – 22 11 2026
+
+artists:
+Artists: Hanna Besenhard, Nanna Kaiser
+
+curation: 
+Jan Tappe
+
+text:
+Every room has its own order. Architecture directs movement, organises sightlines and distinguishes between what
+is visible and what remains in the background. Windows frame views, walls define pathways, and storage areas
+disappear behind closed doors. Exhibitions, too, generally adopt this logic as a matter of course: they follow a route
+along which artworks appear one after another, while the space serves as a seemingly neutral infrastructure. The
+Great Rewiring takes precisely this as its starting point. The exhibition by Hanna Besenhard and Nanna Kaiser under-
+stands the exhibition space TROST in Graz not as a container for art, but as a system of relationships that can be
+rewired. The title describes less a metaphor than a spatial operation. Existing connections are undone, functions
+shifted and spatial hierarchies redistributed. Rather than asking what can be shown in a space, the exhibition asks
+how a space itself can be organised differently.
+
+This form of rewiring connects the artistic practices of both artists. Besenhard and Kaiser are interested in moments
+when objects, materials or apparatuses leave behind their original functions and enter a state of transition. What
+emerges are not self-contained images, but constellations in which materiality, technology and spatial experience
+condition one another. What previously served as a support, tool or infrastructure becomes an object of perception
+in its own right. The exhibition takes as its starting point the striking sightline from the street through the two windows
+into the interior. Rather than simply allowing a view into the exhibition, the windows themselves become small stages.
+The entire space is organised around them. The familiar circuit gives way to a situation in which stage, auditorium
+and backdrop can no longer be clearly distinguished. The exhibition develops not a linear dramaturgy, but a spatial
+simultaneity.
+
+Nanna Kaiser’s work explores clothing and fabric as carriers of identity, memory and social roles. Her
+self-portraits emerge from garments stretched over frames, evoking the body through its very absence. The work
+in the front exhibition space also draws on this form of material storage. Clothing appears not merely as a costume
+that can be put on and taken off, but as a material in which different notions of the self accumulate. In the rear storage
+area, Kaiser presents Die Schneemalerin, a new audio work. Starting from a fragment of a conversation with her
+mother, she circles around the question of how to paint snow. Brief pauses leave room for inner images to form and
+change as the listener listens. Between memory and imagination, a playful format unfolds in which what is heard takes
+shape only in the minds of the listeners.
+
+For The Great Rewiring, Hanna Besenhard develops a sculptural ensemble of wood, felt and sheep’s wool,
+which she dyes using commercially available hair dye. Bench elements form a linear grid that structures the space
+while branching out within it. Situated somewhere between seating, display and stage, these elements resist any
+single, fixed function. On and between them, Besenhard arranges elongated forms made of felt and wood, their
+dimensions echoing those of the human body. They appear as figures and actors, but also as textile surfaces,
+cut-outs and volumes. The arrangement oscillates between geometric order and playful displacement. Within this
+scenographic configuration, body, image and display overlap, as do stage and auditorium: the sculptures become
+actors, while the elements that support them also come into view in their own right.
+
+This shift extends into areas that ordinarily remain hidden. For the first time, TROST’s storage area becomes part of
+the exhibition, taking on the role of a backstage space. An audio work by Nanna makes it acoustically present. At the
+same time, the view opens onto another, previously closed room, where documents and designs from the former
+architectural office have been preserved. They appear neither as historical documents nor as readymades, but as
+a visible layer of an architecture whose history is not concealed, but exhibited alongside the works.
+Theatre here emerges not simply through the presence of a stage, but through the arrangement of elements
+that make a situation legible as a scene. Bodies, costumes, objects and architecture form a configuration in which
+the roles of performers and spectators, foreground and background, representation and presentation are continually
+shifting. The exhibition engages with these conditions not to recreate a theatrical situation, but to reveal its spatial
+prerequisites. What appears to be a stage can also function as a display; what directs the gaze becomes visible itself.
+The boundary between what is shown and the conditions under which it appears is set in motion. This reorganisation
+affects not only the arrangement of the works, but also intervenes directly in the architecture of TROST. For the first
+time, the window axis facing the street is opened up as part of the exhibition, making the view from outside the starting
+point for a spatial staging. The storage area, too, is incorporated into the exhibition. Behind a sheet of Plexiglas,
+documents preserved from the former architectural office come into view: plans, files and everyday administrative
+papers that make the building’s architectural history visible as a material archive. What would otherwise remain in the
+background becomes part of the exhibition space—not as a musealised collection, but as another layer of its history.
+The Great Rewiring thus conceives of exhibition-making as a process of reorganisation. It is not only the works, but
+also architecture, infrastructure and perception that are brought into new relationships. The space is not merely
+activated; it is rewritten.
+
+link: Hanna Besenhard|https://hannabesenhard.com/
+link: Nanna Kaiser|https://nannakaiser.info/
+
+photography: Tom Biela|https://tombiela.com
