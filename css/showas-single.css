@@ -99,7 +99,7 @@ body::after {
     backdrop-filter: blur(8px);
     border-radius: 12px;
     box-sizing: border-box;
-    margin-bottom: 10px;
+    margin-bottom: 5px;
     white-space: normal;
     word-wrap: break-word;
     overflow-wrap: break-word;
@@ -261,7 +261,7 @@ details.exhibition-description-collapsible.exhibition-description--long[open] .e
     margin-bottom: 10px;
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 5px;
     align-items: flex-start;
     line-height: 1;
 }
@@ -500,7 +500,7 @@ details.exhibition-description-collapsible.exhibition-description--long[open] .e
     
     .exhibition-description {
         font-size: var(--font-size-mobile);
-        margin-bottom: 10px;
+        margin-bottom: 5px;
         line-height: var(--body-line-height-mobile);
     }
     
