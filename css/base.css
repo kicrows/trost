@@ -197,15 +197,15 @@ a:focus-visible {
 	display: flex;
 	align-items: flex-start;
 	justify-content: space-between;
-	gap: 10px;
+	gap: 5px;
 	flex-wrap: wrap;
 }
 
 /* Right side navigation group - Instagram, Address, and SHOWS toggle (mobile index only) */
-.frame__top-nav-right {
+	.frame__top-nav-right {
 	display: flex;
 	align-items: flex-start;
-	gap: 10px;
+	gap: 5px;
 	margin-left: auto;
 	order: 3;
 	flex-shrink: 0;
@@ -386,11 +386,11 @@ body.nav-overlay-open .frame__burger .burger-line:last-child {
 }
 
 /* Shows Navigation - now part of top nav */
-.frame__shows-nav {
+	.frame__shows-nav {
 	display: flex;
 	align-items: flex-start;
 	flex-wrap: wrap;
-	gap: 10px;
+	gap: 5px;
 	flex: 1;
 	min-width: 0;
 	order: 2;
@@ -403,13 +403,13 @@ body.nav-overlay-open .frame__burger .burger-line:last-child {
 	flex-shrink: 0;
 }
 
-.shows-nav-list {
+	.shows-nav-list {
 	list-style: none;
 	padding: 0;
 	margin: 0;
 	display: flex;
 	flex-wrap: wrap;
-	gap: 10px;
+	gap: 5px;
 	align-items: flex-start;
 }
 
@@ -1228,7 +1228,7 @@ html.trost-custom-cursor .trost-cursor {
 	.frame__top-nav {
 		flex-direction: row;
 		align-items: flex-start;
-		gap: 10px;
+		gap: 5px;
 		right: var(--nav-inset);
 		flex-wrap: wrap;
 	}
@@ -1251,7 +1251,7 @@ html.trost-custom-cursor .trost-cursor {
 	.frame__top-nav-right {
 		display: flex;
 		flex-direction: row;
-		gap: 10px;
+		gap: 5px;
 		margin-left: auto;
 		order: 2;
 		align-items: flex-start;
@@ -1396,13 +1396,13 @@ html.trost-custom-cursor .trost-cursor {
 	.nav-overlay-shows .shows-nav-list {
 		width: 100%;
 		flex-direction: column;
-		gap: 6px;
+		gap: 5px;
 	}
 
 	.nav-overlay-buttons {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 10px;
+		gap: 5px;
 		margin-top: auto;
 	}
 
