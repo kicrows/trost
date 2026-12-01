@@ -380,6 +380,12 @@ details.exhibition-description-collapsible.exhibition-description--long[open] .e
     padding: 0;
 }
 
+.exhibition-caption a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
 .exhibition-empty {
     text-align: center;
     color: var(--color-text);

@@ -16,6 +16,7 @@ $exhibitionSlug = 'half-dry-half-memory';
 $currentDir = __DIR__;
 $infoTxtPath = $currentDir . '/info.txt';
 $imagesTxtPath = $currentDir . '/images.txt';
+require_once __DIR__ . '/../../includes/exhibition-caption.php';
 
 // Debug: Check if files exist (remove in production)
 if (isset($_GET['debug'])) {
@@ -340,7 +341,7 @@ $isVeryLongDescription = $descriptionLength > 3000;
 									loading="lazy"
 								>
 								<?php if (!empty($imageData['caption'])): ?>
-									<figcaption class="exhibition-caption"><?php echo htmlspecialchars($imageData['caption']); ?></figcaption>
+									<figcaption class="exhibition-caption"><?php echo renderExhibitionCaption($imageData['caption']); ?></figcaption>
 								<?php else: ?>
 									<figcaption class="exhibition-caption"></figcaption>
 								<?php endif; ?>
