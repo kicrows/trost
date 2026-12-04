@@ -75,6 +75,6 @@ activated; it is rewritten.
 
 link: Hanna Besenhard|https://hannabesenhard.com/
 link: Nanna Kaiser|https://nannakaiser.info/
-link: Listen to: Die Schneemalerin|https://nannakaiser.bandcamp.com/album/die-schneemalerin
+link: Watch: Die Schneemalerin|https://www.youtube.com/watch?v=4bLhbPytmg0
 
 photography: Tom Biela|https://tombiela.com
