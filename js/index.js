@@ -30,6 +30,126 @@ if (isMobile) {
     window.addEventListener('resize', updateMobileVh);
 }
 
+let tickerBounceStarted = false;
+function startTickerBounce() {
+    if (tickerBounceStarted || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const ticker = document.querySelector('.page-index .trost-ticker');
+    const cursor = document.getElementById('trost-cursor');
+    if (!ticker || !cursor) return;
+    tickerBounceStarted = true;
+
+    const sphere = cursor.cloneNode(true);
+    sphere.removeAttribute('id');
+    sphere.className = 'trost-cursor trost-ticker-bounce-cursor';
+    sphere.classList.remove('trost-cursor--hidden', 'trost-cursor--hover');
+    sphere.setAttribute('aria-hidden', 'true');
+    ticker.appendChild(sphere);
+
+    const sphereBounds = sphere.getBoundingClientRect();
+    const sphereWidth = sphereBounds.width;
+    const sphereHeight = sphereBounds.height;
+    const firstArcDuration = 560;
+    const root = document.documentElement;
+    const hidePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    let restored = false;
+    let frameId = null;
+
+    if (hidePointer) root.classList.add('trost-ticker-bounce-active');
+
+    const setPosition = (x, y) => {
+        sphere.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
+    };
+    const restore = () => {
+        if (restored) return;
+        restored = true;
+        window.removeEventListener('pagehide', onPageHide);
+        if (frameId !== null) window.cancelAnimationFrame(frameId);
+        root.classList.remove('trost-ticker-bounce-active');
+        sphere.remove();
+    };
+    const onPageHide = () => restore();
+
+    const getTickerPath = () => {
+        const rect = ticker.getBoundingClientRect();
+        const contactX = rect.width * 0.5;
+        const contactY = -(rect.height + sphereHeight) * 0.5;
+        const startX = -rect.left - sphereWidth * 0.5;
+        const startY = window.innerHeight * 0.5 - rect.top - rect.height * 0.5;
+        const dx = contactX - startX;
+        const dy = contactY - startY;
+        const firstChord = Math.hypot(dx, dy);
+        const firstRadius = firstChord / Math.SQRT2;
+        const firstCenterX = (startX + contactX) * 0.5 - dy / firstChord * firstChord * 0.5;
+        const firstCenterY = (startY + contactY) * 0.5 + dx / firstChord * firstChord * 0.5;
+        const firstStartAngle = Math.atan2(startY - firstCenterY, startX - firstCenterX);
+        const rightEdgeDistance = window.innerWidth - rect.left - contactX + sphereWidth * 0.5;
+        const secondRadius = Math.max(rightEdgeDistance * 0.5, firstRadius * 1.05);
+
+        return {
+            startX,
+            startY,
+            contactX,
+            contactY,
+            firstRadius,
+            firstCenterX,
+            firstCenterY,
+            firstStartAngle,
+            secondRadius,
+            secondCenterX: contactX + secondRadius
+        };
+    };
+
+    sphere.style.transition = 'none';
+    const initialPath = getTickerPath();
+    setPosition(initialPath.startX, initialPath.startY);
+    window.addEventListener('pagehide', onPageHide, { once: true });
+
+    const firstSweep = Math.PI * 0.5;
+    const firstAcceleration = 0.85;
+    const reboundEase = 0.45;
+    const reboundRateScale = 1 - reboundEase * 0.5;
+    const reboundDuration = Math.max(
+        500,
+        Math.PI * firstArcDuration
+            / (reboundRateScale * 1.1 * firstSweep * (1 + firstAcceleration))
+    );
+    const totalDuration = firstArcDuration + reboundDuration;
+    const startTime = performance.now();
+
+    const step = (now) => {
+        if (restored) return;
+        const elapsed = Math.min(now - startTime, totalDuration);
+        const path = getTickerPath();
+        let x;
+        let y;
+
+        if (elapsed <= firstArcDuration) {
+            const t = elapsed / firstArcDuration;
+            const eased = (1 - firstAcceleration) * t + firstAcceleration * t * t;
+            const angle = path.firstStartAngle + (Math.PI * 0.5) * eased;
+            x = path.firstCenterX + path.firstRadius * Math.cos(angle);
+            y = path.firstCenterY + path.firstRadius * Math.sin(angle);
+        } else {
+            const t = Math.min((elapsed - firstArcDuration) / reboundDuration, 1);
+            const eased = (t + reboundEase * Math.sin(2 * Math.PI * t) / (4 * Math.PI * reboundRateScale));
+            const angle = Math.PI + Math.PI * eased;
+            x = path.secondCenterX + path.secondRadius * Math.cos(angle);
+            y = path.contactY + path.secondRadius * Math.sin(angle);
+        }
+
+        setPosition(x, y);
+        if (elapsed < totalDuration) {
+            frameId = window.requestAnimationFrame(step);
+        } else {
+            restore();
+        }
+    };
+
+    frameId = window.requestAnimationFrame(step);
+}
+
+
 let lenis = null;
 if (!isMobile) {
     lenis = new Lenis({
@@ -65,6 +185,7 @@ imagesLoaded( document.querySelectorAll('.grid__item'), { background: true }, ()
 
 
     document.body.classList.remove('loading');
+    startTickerBounce();
 
     // Mobile-only: disable homepage scrolling animations and endless behavior
     const isSmallViewport = window.matchMedia('(max-width: 848px)').matches;

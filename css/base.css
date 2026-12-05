@@ -644,7 +644,7 @@ body.nav-overlay-open .frame__burger .burger-line:last-child {
 
 	/* Homepage ticker now participates in flex layout (no independent fixed positioning) */
 	.page-index .trost-ticker {
-		position: static;
+		position: relative;
 		width: 100%;
 		background: #000;
 		color: #fff;
@@ -655,6 +655,30 @@ body.nav-overlay-open .frame__burger .burger-line:last-child {
 		align-items: center;
 		box-sizing: border-box;
 		pointer-events: auto; /* only ticker box is interactive */
+	}
+
+	.page-index .trost-ticker .trost-ticker-bounce-cursor {
+		position: absolute;
+		top: 50%;
+		left: 0;
+		z-index: 1;
+		transition: none;
+	}
+
+	.page-index .trost-ticker-bounce-cursor .trost-cursor__color {
+		animation-duration: 1.15s;
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		html.trost-ticker-bounce-active,
+		html.trost-ticker-bounce-active * {
+			cursor: none !important;
+		}
+
+		html.trost-ticker-bounce-active #trost-cursor {
+			visibility: hidden !important;
+			opacity: 0 !important;
+		}
 	}
 
 	.page-index .trost-ticker__inner {
