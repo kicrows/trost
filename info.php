@@ -48,6 +48,41 @@
 					url('img/logo-trost-filter-01.jpg');
 				background-blend-mode: normal, normal;
 			}
+
+			.about-cursor-flower-slot {
+				display: flex;
+				justify-content: flex-end;
+				width: 100%;
+				margin: 0 0 8px;
+				pointer-events: none;
+			}
+
+			.about-cursor-flower {
+				position: relative;
+				width: clamp(44px, 5vw, 52px);
+				aspect-ratio: 1;
+				flex: 0 0 auto;
+			}
+
+			.about-cursor-flower__orbit,
+			.about-cursor-flower__center {
+				position: absolute;
+				inset: 0;
+				pointer-events: none;
+			}
+
+			.page-info .about-cursor-flower .trost-cursor {
+				position: absolute;
+				top: 50%;
+				left: 50%;
+				z-index: 1;
+				transition: none;
+				pointer-events: none;
+			}
+
+			.about-cursor-flower__center .trost-cursor {
+				z-index: 2;
+			}
 		</style>
 		
 		<!-- Scripts -->
@@ -60,6 +95,12 @@
 			include __DIR__ . '/includes/nav-top.php'; 
 			?>
 			<div class="info-page-container">
+				<div class="about-cursor-flower-slot" aria-hidden="true">
+					<div class="about-cursor-flower">
+						<div class="about-cursor-flower__orbit"></div>
+						<div class="about-cursor-flower__center"></div>
+					</div>
+				</div>
 				<div class="info-page-content text-container">
 					<div class="trost-about-content">
 					trost.spc is an extended studio and occasional exhibition place founded by René Stiegler and Markus Sworcik in 2025. They first worked together on a duo exhibition in 2022 and continued through exhibitions, installations, collaborations and curatorial projects with regional, national and international artists.
@@ -89,5 +130,6 @@ trost.spc functions less as a fixed exhibition format and more as a temporary st
 			});
 		})();
 		</script>
+		<script src="js/about-cursor-flower.js"></script>
 	</body>
 </html>
