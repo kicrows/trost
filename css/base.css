@@ -115,8 +115,8 @@ body {
 /* Homepage background: restore normal grayscale image (no color/opacity animation) */
 /* Homepage background grayscale breathing animation */
 @keyframes trost-home-fade {
-		0%, 100% { --img-fade: 0.7; }
-		50%      { --img-fade: 0.4; }
+		0%, 100% { --img-fade: 0.82; }
+		50%      { --img-fade: 0.62; }
 	}
 
 	/* Mobile: apply global mobile font scale and explicit ticker font-size */
@@ -138,6 +138,19 @@ body.page-index {
 		url('../img/logo-trost-filter-01.jpg');
 	background-blend-mode: normal, normal;
 	animation: trost-home-fade 7s ease-in-out infinite;
+}
+
+.page-index .grid__item-logo {
+	opacity: 0.82;
+}
+
+.page-index .frame__top-nav .button,
+.page-index .frame__shows-nav .shows-nav-item {
+	background: rgba(255, 255, 255, 0.5);
+}
+
+.page-index .trost-bottom-wrapper .trost-fixed-info.text-container {
+	background: rgba(255, 255, 255, 0.5);
 }
 
 	a {
@@ -487,7 +500,7 @@ body.nav-overlay-open .frame__burger .burger-line:last-child {
 }
 
 .grid__item-logo path {
-	fill: #ccc;
+	fill: #dedede;
 }
 
 .grid__item-img {
@@ -1060,7 +1073,7 @@ html.trost-custom-cursor .trost-cursor {
 	}
 
 	.grid__item-logo path {
-		fill: #CCC;
+		fill: #dedede;
 	}
 	.credits {
 		font-size: 1.4vw;
